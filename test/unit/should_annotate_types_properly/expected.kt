@@ -33,6 +33,10 @@ data class TypeThatShouldBeProperlyAnnotated(
     val nonLetterDescription2: String? = null,
     @param:GraphQLDescription("42 numeric description.")
     val nonLetterDescription3: String? = null,
+    @param:GraphQLDescription("Price in \$USD, see \${docs}.")
+    val dollarSignDescription: String? = null,
+    @Deprecated("Use \$newField instead")
+    val dollarSignDeprecated: String? = null,
     @param:GraphQLDescription("(Deprecated) Use something else.")
     @Deprecated("(internal) replaced in v3")
     val nonLetterDeprecated: String? = null

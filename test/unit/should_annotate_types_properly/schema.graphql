@@ -44,6 +44,11 @@ type TypeThatShouldBeProperlyAnnotated {
   """
   nonLetterDescription3: String
   """
+  Price in $USD, see ${docs}.
+  """
+  dollarSignDescription: String
+  dollarSignDeprecated: String @deprecated(reason: "Use $newField instead")
+  """
   (Deprecated) Use something else.
   """
   nonLetterDeprecated: String @deprecated(reason: "(internal) replaced in v3")
