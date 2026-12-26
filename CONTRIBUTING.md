@@ -29,8 +29,19 @@ All functions must be tested with a unit test. Please follow the existing conven
 
 ### 5. Check code style
 
-Before opening a pull request, ensure that you have installed all dependencies so the pre-commit hooks will run.
-These hooks will run ESLint according to the [.eslintrc.json](./.eslintrc.json) and style the code according to the prettier defaults.
+Before committing, run `bun lint` and `bun format` to apply lint fixes and format the code with Prettier.
+Before opening a pull request, run the same validation as CI locally:
+
+```shell
+bun lint-check
+bun format-check
+bun tsc
+bun unit
+bun integration
+bun docs:build
+```
+
+The integration tests require Java 24.
 
 ### 6. Add documentation for new or updated functionality
 
