@@ -27,13 +27,12 @@
     "@graphql-codegen/cli": "7.4.2",
     "@total-typescript/ts-reset": "0.6.1",
     "@types/bun": "1.4.2",
-    "eslint": "10.11.0",
-    "glob": "13.0.6",
-    "husky": "9.1.7",
+    "glob": "15.0.17",
+    "oxlint": "1.99.0",
     "prettier": "3.9.8",
-    "tsdown": "0.23.0",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.70.1"
+    "tsdown": "0.23.13",
+    "tsrs": "7.1.0",
+    "typescript": "7.1.2"
   },
   "scripts": {
     "build": "tsdown src/plugin.ts --deps.neverBundle graphql",
@@ -42,10 +41,9 @@
     "format": "prettier --write .",
     "format-check": "prettier --check .",
     "integration": "bun run build && graphql-codegen && ./gradlew graphqlGenerateSDL && bun test ./test/integration.test.ts",
-    "lint": "bun ./scripts/check-headers.ts && eslint .",
-    "lint:fix": "bun ./scripts/fix-headers.ts && eslint --fix .",
+    "lint": "bun ./scripts/fix-headers.ts && oxlint --type-aware --fix .",
+    "lint-check": "bun ./scripts/check-headers.ts && oxlint --type-aware .",
     "prepack": "bun run build",
-    "prepare": "husky",
     "unit": "bun test ./test/plugin.test.ts"
   },
   "type": "module",
