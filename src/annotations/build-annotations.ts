@@ -85,7 +85,14 @@ export function trimDescription(description?: string) {
   return (
     description
       ?.split("\n")
-      .map((str) => str.trim().replaceAll('"', "").replaceAll("\\", ""))
+      .map((str) =>
+        str
+          .trim()
+          .replaceAll('"', "")
+          .replaceAll("\\", "")
+          // escape "$" so Kotlin does not read it as a string template
+          .replaceAll("$", () => "\\$"),
+      )
       .find((str) => str.length > 0) ?? ""
   );
 }
