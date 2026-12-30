@@ -41,7 +41,7 @@ bun integration
 bun docs:build
 ```
 
-The integration tests require Java 24.
+The integration tests require Java 25.
 
 ### 6. Add documentation for new or updated functionality
 
