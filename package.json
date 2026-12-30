@@ -1,6 +1,6 @@
 {
   "name": "@expediagroup/graphql-kotlin-codegen",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.5.0",
   "main": "dist/plugin.mjs",
   "types": "dist/plugin.d.mts",
   "files": [
@@ -19,17 +19,17 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
-    "@graphql-codegen/java-common": "4.0.1",
+    "@graphql-codegen/java-common": "5.0.0",
     "ts-deepmerge": "8.0.0",
-    "valibot": "1.5.0"
+    "valibot": "1.6.0"
   },
   "devDependencies": {
-    "@graphql-codegen/cli": "7.4.2",
+    "@graphql-codegen/cli": "8.0.1",
     "@total-typescript/ts-reset": "0.6.1",
-    "@types/bun": "1.4.2",
-    "glob": "15.0.17",
-    "oxlint": "1.99.0",
-    "prettier": "3.9.8",
+    "@types/bun": "1.5.0",
+    "glob": "15.0.20",
+    "oxlint": "1.100.0",
+    "prettier": "3.10.3",
     "tsdown": "0.23.13",
     "tsrs": "7.1.0",
     "typescript": "7.1.2"
